@@ -26,7 +26,9 @@ public interface IThreadingStrategy
     int GetAllowedMaxWorkingThreadCount(TimeSpan testExecutionTime, WorkerThreadStats workerThreadStats);
 
     /// <summary>
-    /// Max allows cread thread count
+    /// Get Allowed count of threads to be created
+    /// * Increasing its value, new threads will be created.
+    /// * Decreasing its value, existing threads will be stopped and disposed
     /// </summary>
     int GetAllowedCreatedThreadCount(TimeSpan testExecutionTime, WorkerThreadStats workerThreadStats);
 }
