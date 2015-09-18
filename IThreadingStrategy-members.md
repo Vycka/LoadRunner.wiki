@@ -17,7 +17,6 @@ public interface IThreadingStrategy
     /// </summary>
     /// 
     int ThreadCreateBatchSize { get; }
-    //int GetThreadCreateBatchSize(TimeSpan testExecutionTime);
 
     /// <summary>
     /// Max allowed working thread count. (It can be smaller than GetAllowedCreatedThreadCount)
