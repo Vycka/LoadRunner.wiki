@@ -40,7 +40,7 @@ It will start execution with [initialThreadcount] created threads, and each time
 
 ```cs
 /// <summary>
-/// Increases Created & working thread count periodically within execution of LoadTest
+/// Increases Created and working thread count periodically within execution of LoadTest
 /// </summary>
 /// <param name="initialThreadcount">Initial Created thread count</param>
 /// <param name="increaseTimePeriod">Delay before increasing created thread count by [increaseBatchSize]</param>
