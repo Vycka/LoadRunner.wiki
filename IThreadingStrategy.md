@@ -3,7 +3,7 @@ IThreadingStrategy Represents logic mainly used to calculate for these metrics:
  * [Allowed concurrent working thread count]
 
 By which LoadRunnerEngine will try to control LoadTest execution workflow.
-
+## IThreadingStrategy Interface
 ```cs
 public interface IThreadingStrategy
 {
@@ -33,3 +33,19 @@ public interface IThreadingStrategy
     int GetAllowedCreatedThreadCount(TimeSpan testExecutionTime, WorkerThreadStats workerThreadStats);
 }
 ```
+
+## IncrementalThreadCount
+IncrementalThreadCount strategy dictates, how much threads will be created and  working withing LoadTest execution time.
+It will start execution with [initialThreadcount] created threads, and each time a [increaseTimePeriod] threshold hits, [increaseBatchSize] amount of new threads will be created for work.
+
+
+/// <summary>
+/// Increases Created & working thread count periodically within execution of LoadTest
+/// </summary>
+/// <param name="initialThreadcount">Initial Created thread count</param>
+/// <param name="increaseTimePeriod">Delay before increasing created thread count by [increaseBatchSize]</param>
+/// <param name="increaseBatchSize">Amount of threads to create after each [increaseTimePeriod] time is reached</param>
+public IncrementalThreadCount(int initialThreadcount, TimeSpan increaseTimePeriod, int increaseBatchSize)
+## IncrementalWorkingThreadCount
+
+## SemiAutoThreadCount
