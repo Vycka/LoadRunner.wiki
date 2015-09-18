@@ -38,7 +38,7 @@ public interface IThreadingStrategy
 IncrementalThreadCount strategy dictates, how much threads will be created and  working withing LoadTest execution time.
 It will start execution with [initialThreadcount] created threads, and each time a [increaseTimePeriod] threshold hits, [increaseBatchSize] amount of new threads will be created for work.
 
-
+```cs
 /// <summary>
 /// Increases Created & working thread count periodically within execution of LoadTest
 /// </summary>
@@ -46,6 +46,8 @@ It will start execution with [initialThreadcount] created threads, and each time
 /// <param name="increaseTimePeriod">Delay before increasing created thread count by [increaseBatchSize]</param>
 /// <param name="increaseBatchSize">Amount of threads to create after each [increaseTimePeriod] time is reached</param>
 public IncrementalThreadCount(int initialThreadcount, TimeSpan increaseTimePeriod, int increaseBatchSize)
+```
+
 ## IncrementalWorkingThreadCount
 
 ## SemiAutoThreadCount
