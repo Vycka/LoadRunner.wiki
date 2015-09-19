@@ -1,7 +1,7 @@
 Welcome to the LoadRunner wiki!
 
 ### TOC:
-* [Readme.md](../../blob/master/README.md) - QuickIntro
+* [Readme.md](../blob/master/README.md) - QuickIntro
 * [LoadRunnerEngine configuration]:
   * [ILoadTestScenario](ILoadTestScenario)
   * [LoadRunnerParameters]:
