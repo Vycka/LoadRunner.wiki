@@ -4,7 +4,7 @@ IThreadingStrategy Represents logic mainly used to calculate for these metrics:
 
 By which LoadRunnerEngine will try to control LoadTest execution workflow.
 
-## Read more about IThreadingStrategy strategies:
+## Existing strategies
 [IncrementalThreadCount strategy](#incrementalthreadcount)
 
 [IncrementalWorkingThreadCount strategy](#incrementalworkingthreadcount)
