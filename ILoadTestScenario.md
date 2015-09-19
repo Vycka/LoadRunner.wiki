@@ -1,6 +1,6 @@
 `ILoadTestScenario` is a template for defining LoadTest scenario. Each worker-thread will create its own `ILoadTestScenario` instance and will keep it persistent until working-thread is stopped.
 
-### Here is full implementation example:
+### Full implementation example
 ```cs
 public class TestScenario : ILoadTestScenario
 {
