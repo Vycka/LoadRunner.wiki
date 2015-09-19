@@ -55,7 +55,8 @@ public IEnumerable<HistogramResultRow> GetResults();
 public TotalsResultsAggregator();
 
 public ResultsContainer GetResults();
-
+```
+```
 {
   "Results": [
     {
