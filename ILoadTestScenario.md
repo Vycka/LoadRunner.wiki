@@ -58,8 +58,11 @@ public class TestScenario : ILoadTestScenario
 
     public void ScenarioTearDown(ITestContext testContext)
     {
-        Debug.WriteLine("ScenarioTearDown Executes once LoadTest execution is over");
+        Debug.WriteLine("ScenarioTearDown is called only once before object is destroyed");
         Debug.WriteLine("Exceptions here are not handled!");
+
+        Debug.WriteLine("Usually ScenarioTearDown is called for all objects, when LoadTest is over");
+        Debug.WriteLine("Unless worker-thread count is lowered by IThreadingStrategy, and thread is stopped because of that");
     }
 }
 ```
