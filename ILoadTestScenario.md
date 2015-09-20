@@ -63,6 +63,7 @@ public class TestScenario : ILoadTestScenario
 
         Debug.WriteLine("Usually ScenarioTearDown is called for all objects, when LoadTest is over");
         Debug.WriteLine("Unless worker-thread count is lowered by IThreadingStrategy, and thread is stopped because of that");
+        Debug.WriteLine("Though currently none of provided ThreadingStrategies lowers thread-count");
     }
 }
 ```
