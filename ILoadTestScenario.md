@@ -10,8 +10,6 @@ public class TestScenario : ILoadTestScenario
     {
         Debug.WriteLine("ScenarioSetup Executes on thread creation");
         Debug.WriteLine("Exceptions here are not handled!");
-
-        //throw new Exception("2% error chance for testing");
     }
 
     public void IterationSetup(ITestContext testContext)
@@ -61,7 +59,6 @@ public class TestScenario : ILoadTestScenario
     public void ScenarioTearDown(ITestContext testContext)
     {
         Debug.WriteLine("ScenarioTearDown Executes once LoadTest execution is over");
-
         Debug.WriteLine("Exceptions here are not handled!");
     }
 }
