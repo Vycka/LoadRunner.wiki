@@ -36,7 +36,7 @@ public TimeHistogramResultsAggregator(TimeSpan aggregationTimeInterval);
 /// </summary>
 /// <param name="aggregationTimeInterval">Time interval to group results by</param>
 /// <param name="subGroupByKeyCalculatorFunction">Secondary aggregation function</param>
-public TimeHistogramResultsAggregator(TimeSpan aggregationTimeInterval, Func<TestContextResult, string> subGroupByKeyCalculatorFunction)
+public TimeHistogramResultsAggregator(TimeSpan aggregationTimeInterval, Func<TestContextResult, string> subGroupByKeyCalculatorFunction);
 
 public IEnumerable<HistogramResultRow> GetResults();
 ```
