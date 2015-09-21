@@ -5,7 +5,6 @@
 ## Existing [IResultsAggregator] types
 
 * [HistogramResultsAggregator](#histogramresultsaggregator)
-* [ThreadHistogramResultsAggreagor](#threadhistogramresultsaggreagor)
 * [TimeHistogramResultsAggregator](#timehistogramresultsaggregator)
 * [TotalsResultsAgreggator](#totalsresultsagreggator)
 
@@ -23,17 +22,6 @@ public HistogramResultsAggregator(Func<TestContextResult, object> groupByKeyCalc
 
 public IEnumerable<HistogramResultRow> GetResults();
 ```
-
-### ThreadHistogramResultsAggreagor
-Simple extension of HistogramResultsAggregator. It groups results by Worker-Thread instances.
-
-```cs
-public ThreadHistogramResultsAggregator()
-    : base(result => result.ThreadId)
-
-public IEnumerable<HistogramResultRow> GetResults();
-```
-
 ### TimeHistogramResultsAggregator
 
 ```cs
@@ -42,6 +30,13 @@ public IEnumerable<HistogramResultRow> GetResults();
 /// </summary>
 /// <param name="aggregationTimeInterval">Time interval to group results by</param>
 public TimeHistogramResultsAggregator(TimeSpan aggregationTimeInterval);
+
+/// <summary>
+/// Groups results by test execution time and secondary aggregation function
+/// </summary>
+/// <param name="aggregationTimeInterval">Time interval to group results by</param>
+/// <param name="subGroupByKeyCalculatorFunction">Secondary aggregation function</param>
+public TimeHistogramResultsAggregator(TimeSpan aggregationTimeInterval, Func<TestContextResult, string> subGroupByKeyCalculatorFunction)
 
 public IEnumerable<HistogramResultRow> GetResults();
 ```
