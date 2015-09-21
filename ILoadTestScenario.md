@@ -68,7 +68,22 @@ public class TestScenario : ILoadTestScenario
 }
 ```
 
-## LoadTestBase
+### LoadTestScenarioValidator
+Tool for testing and debugging provided ILoadTestScenario.
+This tool executes single iteration from `ScenarioSetup` to` ScenarioTearDown` for provided ILoadTestScenario.
+However, errors are not handled on purpose, to help identify potential problems with ILoadTestScenario.
+
+```cs
+        /// <summary>
+        /// Validates ILoadTest scenario correctness by executing single test iteration
+        /// from ScenarioSetup to ScenarioTearDown on the same thread.
+        /// Exceptions are not handled on purpose to ease problem identification while developing.
+        /// </summary>
+        /// <param name="loadTestScenario">ILoadTestScenario object</param>
+        /// <returns>Raw result from single iteration</returns>
+        public static TestContextResult Validate(ILoadTestScenario loadTestScenario);
+```
+### LoadTestBase
 `LoadTestBase` is a premade alternative to save up some lines of code.
 ```cs
 public abstract class LoadTestBase : ILoadTestScenario
