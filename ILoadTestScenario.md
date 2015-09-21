@@ -70,7 +70,7 @@ public class TestScenario : ILoadTestScenario
 
 ### LoadTestScenarioValidator
 Tool for testing and debugging provided ILoadTestScenario.
-This tool executes single iteration from `ScenarioSetup` to` ScenarioTearDown` for provided ILoadTestScenario.
+This tool executes single iteration from `ScenarioSetup` to `ScenarioTearDown` for provided ILoadTestScenario.
 However, errors are not handled on purpose, to help identify potential problems with ILoadTestScenario.
 
 ```cs
