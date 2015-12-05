@@ -1,7 +1,7 @@
 Welcome to the LoadRunner wiki!
 
 ### TOC:
-* [QuickIntro](QuickIntro) - QuickIntro
+* [QuickIntro](QuickIntro)
 * [LoadRunnerEngine configuration]:
   * [ILoadTestScenario](ILoadTestScenario)
   * [LoadRunnerParameters]:
