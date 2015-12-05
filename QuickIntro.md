@@ -9,3 +9,5 @@
 
 * Write a ticket if you got questions
 * Good luck :)
+
+![](https://raw.githubusercontent.com/Vycka/LoadRunner/master/diagrams/Architecture.png)
