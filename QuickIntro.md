@@ -4,7 +4,7 @@
   - [AggregationSetup.cs](https://github.com/Vycka/LoadRunner/blob/master/demo/AggregationSetup.cs) - Setup what will data be meassured
   - [ParametersSetup.cs](https://github.com/Vycka/LoadRunner/blob/master/demo/ParametersSetup.cs) - Setup execution parameters (threads, duration, speed, etc...)
   - [QuickIntroLoadTest.cs](https://github.com/Vycka/LoadRunner/blob/master/demo/QuickIntroLoadTest.cs) - Put it all together
-  - [Program.cs](demo/Program.cs) - Run it
+  - [Program.cs](https://github.com/Vycka/LoadRunner/blob/master/demo/Program.cs) - Run it
 * [DemoResults.xlsx](https://github.com/Vycka/LoadRunner/blob/master/demo/DemoResults.xlsx) to see what kind of output to expect from this tool
 
 * Write a ticket if you got questions
