@@ -11,6 +11,7 @@ By which LoadRunnerEngine will try to control LoadTest execution workflow.
 
 [SemiAutoThreadCount strategy](#semiautothreadcount)
 
+[FixedThreadCount strategy](#fixedthreadcount)
 
 [IThreadingStrategy interface](#ithreadingstrategy-interface)
 
@@ -58,6 +59,14 @@ It might be useful when combining with IncrementalSpeedStrategy
 /// </summary>
 /// <param name="minThreadCount">initial thread count to create</param>
 /// <param name="maxThreadCount">Maximum alowed thread count to be created within LoadTest execution</param>
+public SemiAutoThreadCount(int minThreadCount, int maxThreadCount)
+```
+
+### FixedThreadCount
+Keep created/working thread counts always fixed.
+
+```cs
+public FixedThreadCount(int createdThreadCount, int workingThreadCount)
 ```
 
 ### IThreadingStrategy Interface
