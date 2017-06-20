@@ -1,4 +1,4 @@
-# **Aggregator defined below is [Obsolete]. Use barely documented HistogramAggregator [AggregationSetup.cs](Vycka/LoadRunner/blob/master/demo/AggregationSetup.cs)**
+# **Aggregator defined below is [Obsolete]. Use barely documented HistogramAggregator [AggregationSetup.cs](/Vycka/LoadRunner/blob/master/demo/AggregationSetup.cs)**
 
 * IResultsAggregator receives raw results from each Iteration via [TestContextResult], and aggregates results into more readable format. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
