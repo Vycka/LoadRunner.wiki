@@ -13,6 +13,7 @@ By which LoadRunnerEngine will try to control LoadTest execution workflow.
 
 [FixedThreadCount strategy](#fixedthreadcount)
 
+
 [IThreadingStrategy interface](#ithreadingstrategy-interface)
 
 ### IncrementalThreadCount
