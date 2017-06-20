@@ -1,3 +1,5 @@
+# **Aggregator defined below is [Obsolete]. Use barely documented HistogramAggregator [AggregationSetup.cs](/demo/AggregationSetup.cs)**
+
 * IResultsAggregator receives raw results from each Iteration via [TestContextResult], and aggregates results into more readable format. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
 * Histogram results can be exported to CSV using [HistogramCsvExport](src/Viki.LoadRunner.Engine/Utils/HistogramCsvExport.cs) util.
