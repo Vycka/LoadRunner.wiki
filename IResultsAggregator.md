@@ -86,7 +86,7 @@ public interface IResult : IIterationMetadata<object>
 ```cs
 /// <summary>
 /// Checkpoint acts as meassurement point in test iteration
-/// In successful iteration - ResultContext will contain 4 system checkpoints:
+/// In successful iteration - [IResult] will contain 4 system checkpoints:
 /// 
 /// # Checkpoint.IterationSetupCheckpointName
 ///  * Created before calling ScenarioSetup()
