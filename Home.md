@@ -6,7 +6,7 @@ Welcome to the LoadRunner wiki!
   * [ILoadTestScenario](ILoadTestScenario)
 
   * [ILoadRunnerSettings]:
-    * [Limits] - Control thresholds which decide, how long LoadTest execution will run.
+    * [Limits] - [Should be done in v0.8] Control thresholds which decide, how long LoadTest execution will run.
     * [SpeedStrategy] - Controls maximum allowed load by dampening executed iterations per second count
       * [FixedSpeed] - Fixed speed throughout whole test
       * [IncrementalSpeed] - Increase speed gradually.
