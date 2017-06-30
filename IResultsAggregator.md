@@ -21,6 +21,8 @@ public class HistogramAggregator : IResultsAggregator
 {
     /// <summary>
     /// Register dimension (aka X value)
+    /// Each registered dimension will become part of composite key for aggregation.
+    /// Think of each dimension as part of GROUP BY key.
     /// </summary>
     /// <param name="dimension">dimension object</param>
     /// <returns>Current HistogramAggregator instance</returns>
@@ -28,14 +30,17 @@ public class HistogramAggregator : IResultsAggregator
 
     /// <summary>
     /// Register metric (aka Y value)
+    /// Rows grouped by provided dimensions will be aggregated with registered metrics.
+    /// <param name="metric">metric object</param>
     /// </summary>
-    /// <returns>Current HistogramAggregator instance</returns>
+    /// <returns>Current HistogramAggregator instance</return
     public HistogramAggregator Add(IMetric metricTemplate);
 
     /// <summary>
     /// Ignore column when building results
     /// </summary>
     /// <param name="columnName">Column name to ignore</param>
+    /// <returns>Current HistogramAggregator instance</returns>
     public HistogramAggregator Ignore(string columnName)
 
     /// <summary>
@@ -43,6 +48,7 @@ public class HistogramAggregator : IResultsAggregator
     /// </summary>
     /// <param name="sourceColumnName">source column name</param>
     /// <param name="alias">Name to replace it with</param>
+    /// <returns>Current HistogramAggregator instance</returns>
     public HistogramAggregator Alias(string sourceColumnName, string alias)
 
     /// <summary>
