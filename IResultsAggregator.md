@@ -2,8 +2,6 @@
 ** It's main purpose is to aggregate raw measurements into more business-understandable metrics. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
 
-* Histogram results can be exported to CSV using [HistogramCsvExport](src/Viki.LoadRunner.Engine/Utils/HistogramCsvExport.cs) util.
-
 ## Interface
 
 * [IResultsAggregator interface](#iresultsaggregator-interface)
