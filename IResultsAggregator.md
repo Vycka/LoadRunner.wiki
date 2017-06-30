@@ -199,7 +199,7 @@ public class HistogramAggregator : IResultsAggregator
     public HistogramAggregator Alias(string sourceColumnName, string alias)
 
     /// <summary>
-    /// Builds results into object having collumn names array  2d array data grid
+    /// Builds results into object having collumn names array and 2d array data grid
     /// </summary>
     public HistogramResults BuildResults()
 
