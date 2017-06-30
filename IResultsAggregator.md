@@ -88,17 +88,17 @@ public interface IResult : IIterationMetadata<object>
 /// Checkpoint acts as meassurement point in test iteration
 /// In successful iteration - [IResult] will contain 4 system checkpoints:
 /// 
-/// # Checkpoint.IterationSetupCheckpointName
+/// Checkpoint.IterationSetupCheckpointName
 ///  * Created before calling ScenarioSetup()
-/// # Checkpoint.IterationStartCheckpointName
+/// Checkpoint.IterationStartCheckpointName
 ///  * Created before starting ExecuteScenario()
 ///  * Also at this time the timer will get started
-/// # Checkpoint.IterationEndCheckpointName
+/// Checkpoint.IterationEndCheckpointName
 ///  * Created after successful ExecuteScenario() execution
 ///  * It will contain total ExecuteScenario() execution time
 ///  * Failed iterations won't have this checkpoint.
 ///  * Timer will also stop here
-/// # Checkpoint.IterationTearDownCheckpointName
+/// Checkpoint.IterationTearDownCheckpointName
 ///  * Created before calling IterationTearDown()
 /// 
 /// If there is unhandled exception in Setup, Execute or Teardown steps, it will get logged to the last created checkpoint.
