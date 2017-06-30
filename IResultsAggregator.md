@@ -6,8 +6,60 @@
 
 ## [IResultsAggregator] implementations
 
+* [HistogramAggregator](#histogramaggregator)
+*
+* [StreamAggregator](#streamaggregator)
+* [JsonStreamAggregator (PoC)](#jsonstreamaggregator)
 * [IResultsAggregator interface](#iresultsaggregator)
 
+### HistogramAggregator
+```cs
+/// <summary>
+/// Modular 2D histogram aggregator/builder. Use Add() method to register concrete IDiminension's & IMetric's
+/// </summary>
+public class HistogramAggregator : IResultsAggregator
+{
+    /// <summary>
+    /// Register dimension (aka X value)
+    /// </summary>
+    /// <param name="dimension">dimension object</param>
+    /// <returns>Current HistogramAggregator instance</returns>
+    public HistogramAggregator Add(IDimension dimension);
+
+    /// <summary>
+    /// Register metric (aka Y value)
+    /// </summary>
+    /// <returns>Current HistogramAggregator instance</returns>
+    public HistogramAggregator Add(IMetric metricTemplate);
+
+    /// <summary>
+    /// Ignore column when building results
+    /// </summary>
+    /// <param name="columnName">Column name to ignore</param>
+    public HistogramAggregator Ignore(string columnName)
+
+    /// <summary>
+    /// Rename result columns to desired names
+    /// </summary>
+    /// <param name="sourceColumnName">source column name</param>
+    /// <param name="alias">Name to replace it with</param>
+    public HistogramAggregator Alias(string sourceColumnName, string alias)
+
+    /// <summary>
+    /// Builds results into object having collumn names array  2d array data grid
+    /// </summary>
+    public HistogramResults BuildResults()
+
+    /// <summary>
+    /// Builds dynamic results objects list, where each object has property name equal to column name.
+    /// Result serialized to JSON it would produce output, which compatible with online JSON -> CSV converters.
+    /// </summary>
+    public IEnumerable<object> BuildResultsObjects()
+}
+```
+
+### StreamAggregator
+### JsonStreamAggregator PoC
 
 ### IResultsAggregator
 
@@ -28,7 +80,6 @@
         /// <summary>
         /// Results from all running threads will be poured into this one.
         /// </summary>
-
         void TestContextResultReceived(IResult result);
 
         /// <summary>
