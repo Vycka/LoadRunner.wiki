@@ -159,6 +159,7 @@ public interface IIterationMetadata<TUserData>
 ```
 
 ### HistogramAggregator
+ * [Histogram aggregator details WiP](Histogram-Aggregator)
 ```cs
 /// <summary>
 /// Modular 2D grid histogram aggregator/builder. Use Add() method to register concrete IDiminension's & IMetric's
