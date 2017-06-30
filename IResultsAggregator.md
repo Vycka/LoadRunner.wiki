@@ -1,5 +1,5 @@
 * IResultsAggregator receives raw results from each iteration via [IResult] object
-** It's main purpose is to aggregate raw measurements into more business-understandable metrics. 
+* It's main purpose is to aggregate raw measurements into more business-understandable metrics. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
 
 ## Interface
