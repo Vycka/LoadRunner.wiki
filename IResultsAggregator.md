@@ -15,7 +15,7 @@
 ### HistogramAggregator
 ```cs
 /// <summary>
-/// Modular 2D histogram aggregator/builder. Use Add() method to register concrete IDiminension's & IMetric's
+/// Modular 2D grid histogram aggregator/builder. Use Add() method to register concrete IDiminension's & IMetric's
 /// </summary>
 public class HistogramAggregator : IResultsAggregator
 {
