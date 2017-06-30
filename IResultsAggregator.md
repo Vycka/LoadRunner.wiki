@@ -1,5 +1,5 @@
 * IResultsAggregator receives raw results from each iteration via [IResult] object
-** It's main purpose is to aggregate raw measurements into more business-understandable format. 
+** It's main purpose is to aggregate raw measurements into more business-understandable metrics. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
 
 * Histogram results can be exported to CSV using [HistogramCsvExport](src/Viki.LoadRunner.Engine/Utils/HistogramCsvExport.cs) util.
@@ -8,6 +8,7 @@
 
 * [IResultsAggregator interface](#iresultsaggregator-interface)
 * [IResult interface](#iresult-interface)
+* [ICheckpoint interface](#icheckpoint-interface)
 * [IIterationMetadata&lt;TUserData&gt; interface](#iiterationmetadatatuserdata-interface)
 
 ## Implementations
@@ -60,7 +61,7 @@ public interface IResult : IIterationMetadata<object>
     ICheckpoint[] Checkpoints { get; }
 
     /// <summary>
-    /// It contains value when this iteration  started (relative to LoadTest start)
+    /// It contains value when this iteration started (relative to LoadTest start)
     /// </summary>
     TimeSpan IterationStarted { get;  }
 
@@ -81,6 +82,36 @@ public interface IResult : IIterationMetadata<object>
     /// </summary>
     int WorkingThreads { get; }
 }
+```
+### ICheckpoint interface
+
+```cs
+    /// <summary>
+    /// Checkpoint acts as meassurement point in test iteration
+    /// In successful iteration - ResultContext will contain 4 system checkpoints:
+    ///  * [Checkpoint.IterationEndCheckpointName] will contain meassured duration of ILoadTestScenario.ExecuteScenario().
+    ///  * See [Viki.LoadRunner.Engine.Executor.Context.Checkpoint.***Name] for names of other 3.
+    /// If there is unhandled exception, it will be logged to the last created checkpoint
+    ///  * E.g. if test fails in the middle of ExecuteScenario() and there are no custom checkpoints defined. Error will get logged to [Checkpoint.IterationStartCheckpointName] checkpoint.
+    /// </summary>
+    public interface ICheckpoint
+    {
+        /// <summary>
+        /// Name of checkpoint
+        /// </summary>
+        string Name { get; }
+
+        /// <summary>
+        /// Timepint of iteration when checkpoint was taken
+        /// </summary>
+        TimeSpan TimePoint { get; }
+
+        /// <summary>
+        /// If executed code below checkpoint creation throws error.
+        /// Last previously created checkpoint will have this property set with thrown exception.
+        /// </summary>
+        Exception Error { get; }
+    }
 ```
 
 ### IIterationMetadata&lt;TUserData&gt; interface
