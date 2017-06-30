@@ -180,7 +180,7 @@ public class HistogramAggregator : IResultsAggregator
     /// Rows grouped by provided dimensions will be aggregated with registered metrics.
     /// <param name="metric">metric object</param>
     /// </summary>
-    /// <returns>Current HistogramAggregator instance</return
+    /// <returns>Current HistogramAggregator instance</return>
     public HistogramAggregator Add(IMetric metricTemplate);
 
     /// <summary>
