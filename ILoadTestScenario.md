@@ -68,6 +68,9 @@ public class TestScenario : ILoadTestScenario
 }
 ```
 
+### Checkpoint
+ * [ICheckpoint details](IResultsAggregator#icheckpoint-interface)
+
 ### LoadTestScenarioValidator
 Tool for testing and debugging provided `ILoadTestScenario`.
 This tool executes single iteration from `ScenarioSetup` to `ScenarioTearDown` for provided ILoadTestScenario.
