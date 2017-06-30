@@ -1,16 +1,121 @@
-* IResultsAggregator receives raw results from each iteration via [TestContextResult]
+* IResultsAggregator receives raw results from each iteration via [IResult] object
 ** It's main purpose is to aggregate raw measurements into more business-understandable format. 
 * Any number of aggregators can be registered to LoadRunnerEngine.
 
 * Histogram results can be exported to CSV using [HistogramCsvExport](src/Viki.LoadRunner.Engine/Utils/HistogramCsvExport.cs) util.
 
-## [IResultsAggregator] implementations
+## Interface
+
+* [IResultsAggregator interface](#iresultsaggregator-interface)
+* [IResult interface](#iresult-interface)
+* [IIterationMetadata&lt;TUserData&gt; interface](#iiterationmetadatatuserdata-interface)
+
+## Implementations
 
 * [HistogramAggregator](#histogramaggregator)
-*
 * [StreamAggregator](#streamaggregator)
 * [JsonStreamAggregator (PoC)](#jsonstreamaggregator)
-* [IResultsAggregator interface](#iresultsaggregator)
+
+### IResultsAggregator interface
+
+```cs
+    /// <summary>
+    /// This interface defines handling of raw results received from ongoing test.
+    /// </summary>
+    /// <remarks>Aggregators are expected to contain their errors.
+    /// Thrown exceptions will break test execution.</remarks>
+    public interface IResultsAggregator
+    {
+        /// <summary>
+        /// Signals aggregator, that new test execution is about to begin
+        /// Aggregator can reset stats here if needed.
+        /// </summary>
+        void Begin();
+
+        /// <summary>
+        /// Results from all running threads will be poured into this one.
+        /// </summary>
+        void TestContextResultReceived(IResult result);
+
+        /// <summary>
+        /// Signals aggregator, that test execion has ended and all meassurements have been delivered.
+        /// </summary>
+        void End();
+    }
+```
+
+### IResult interface
+
+```cs
+/// <summary>
+/// IResult defines meassurement data structure
+/// this can be seen as fundamental raw data.
+/// Only the list of these IResult's are needed for meassured data aggregation.
+/// </summary>
+public interface IResult : IIterationMetadata<object>
+{
+    /// <summary>
+    /// All checkpoints containing meassurements from whole iteration
+    /// </summary>
+    ICheckpoint[] Checkpoints { get; }
+
+    /// <summary>
+    /// It contains value when this iteration  started (relative to LoadTest start)
+    /// </summary>
+    TimeSpan IterationStarted { get;  }
+
+    /// <summary>
+    /// It contains value when this iteration ended (relative to LoadTest start)
+    /// </summary>
+    TimeSpan IterationFinished { get; }
+
+    /// <summary>
+    /// Count of currently created worker threads at the end of this iteration
+    /// This value will be set at the [IterationFinished] moment.
+    /// </summary>
+    int CreatedThreads { get; }
+
+    /// <summary>
+    /// Count of currently working worker threads at the end of this iteration
+    /// This value will be set at the [IterationFinished] moment.
+    /// </summary>
+    int WorkingThreads { get; }
+}
+```
+
+### IIterationMetadata&lt;TUserData&gt; interface
+
+```cs
+/// <summary>
+/// Only iteration metadata containing values (no meassurements)
+/// </summary>
+/// <typeparam name="TUserData">type of UserData it will carry</typeparam>
+public interface IIterationMetadata<TUserData>
+{
+    /// <summary>
+    /// Unique Iteration ID withing all worker-threads (Starts from zero)
+    /// [Tip: If scenario fits - this reference ID can be used as index for test-data datasources]
+    /// </summary>
+    int GlobalIterationId { get; }
+
+    /// <summary>
+    /// Unique Iteration ID withing current instance of ILoadTestScenario (Starts from zero)
+    /// [Tip: If scenario fits - this reference ID can be used as index for test-data datasources]
+    /// </summary>
+    int ThreadIterationId { get; }
+
+    /// <summary>
+    /// Unique worker-thread ID. It will stay the same throughout all ILoadTestScenario instance lifetime (Starts from zero)
+    /// [Tip: If scenario fits - this reference ID can be used as index for test-data datasources]
+    /// </summary>
+    int ThreadId { get; }
+
+    /// <summary>
+    /// Field mainly used for passing data from test iteration to custom aggregation.
+    /// </summary>
+    TUserData UserData { get; set; }
+}
+```
 
 ### HistogramAggregator
 ```cs
@@ -66,31 +171,3 @@ public class HistogramAggregator : IResultsAggregator
 
 ### StreamAggregator
 ### JsonStreamAggregator PoC
-
-### IResultsAggregator
-
-```cs
-    /// <summary>
-    /// This interface defines handling of raw results received from ongoing test.
-    /// </summary>
-    /// <remarks>Aggregators are expected to contain their errors.
-    /// Thrown exceptions will break test execution.</remarks>
-    public interface IResultsAggregator
-    {
-        /// <summary>
-        /// Signals aggregator, that new test execution is about to begin
-        /// Aggregator can reset stats here if needed.
-        /// </summary>
-        void Begin();
-
-        /// <summary>
-        /// Results from all running threads will be poured into this one.
-        /// </summary>
-        void TestContextResultReceived(IResult result);
-
-        /// <summary>
-        /// Signals aggregator, that test execion has ended and all meassurements have been delivered.
-        /// </summary>
-        void End();
-    }
-```
