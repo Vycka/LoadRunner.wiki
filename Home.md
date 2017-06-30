@@ -22,8 +22,3 @@ Welcome to the LoadRunner wiki!
     * [Histogram aggregator] - TBC - Configurable with Dimensions/Metrics aggregator.
     * [Stream aggregator] - TBC
     * [JsonStream aggregator] - TBC
-* Aggregator results:
-  * [HistogramResultsRow]
-  * [ResultsItemRow]
-  * [ResultItemTotals]
-
