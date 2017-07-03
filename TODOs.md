@@ -1,8 +1,8 @@
 _...not much time to work on this one, but it's not dead..._
 
 ## v0.8 - Architectural overhaul
-* Give as much fundamental control strategy interfaces like IThreadingStrategy, ISpeedStrateg, etc...
-  *  Unlocks more customization without needing changes to core.
+* Give as much as possible fundamental control to strategy interfaces like IThreadingStrategy, ISpeedStrateg, etc...
+  *  Unlocks more customization without requiring changes to core.
 * Decouple threads. 
   * No more root thread to coordinate children.
   * Better multi-threaded scalability.
