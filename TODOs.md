@@ -1,0 +1,19 @@
+_...not much time to work on this one, but it's not dead..._
+
+## v0.8 - Architectural overhaul
+* Give as much fundamental control to IThreadingStrategy, ISpeedStrategy and for other controller interfaces.
+  *  Unlocks more customization without needing changes to core
+* Decouple threads. 
+  * No more root thread to coordinate children.
+  * Better multi-threaded scalability.
+* Easier settings builder.
+## 0.9 - TBD
+Potential milestones:
+* All xml-doc'ed.
+* Wiki documentation.
+* Unit-Tests
+* HistogramAggregator precision overhaul.
+* Examples.
+* ReplayLogs execution configuration preset.
+## 1.0
+* UI
