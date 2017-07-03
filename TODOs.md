@@ -12,9 +12,9 @@ Potential milestones:
 * All xml-doc'ed.
 * Wiki documentation.
 * Cool data-flow architectural diagram.
-* Unit-Tests
+* Unit-Tests.
 * HistogramAggregator precision overhaul.
 * Examples.
 * ReplayLogs execution configuration preset.
 ## 1.0
-* UI
+* UI.
