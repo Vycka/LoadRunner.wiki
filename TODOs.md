@@ -11,6 +11,7 @@ _...not much time to work on this one, but it's not dead..._
 Potential milestones:
 * All xml-doc'ed.
 * Wiki documentation.
+* Cool data-flow architectural diagram.
 * Unit-Tests
 * HistogramAggregator precision overhaul.
 * Examples.
