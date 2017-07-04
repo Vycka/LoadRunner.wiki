@@ -17,5 +17,6 @@ Potential milestones:
 * Examples.
 * ReplayLogs execution configuration preset.
 ## 1.0
+* Enforcing some versioning rules [Major.Minor.Build]
 * JsonStreamAggregator finalized. (beta already accessible in Tools nuget)
 * UI.
