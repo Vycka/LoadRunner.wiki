@@ -10,6 +10,7 @@
 
 * Write a ticket if you got questions
 * Good luck :)
+* [Future](TODOs)
 
 ***Sorry for poor documentation, I don't have much time to work on it ATM, but if having any questions/suggestions/etc, feel free to contact me.***
 
