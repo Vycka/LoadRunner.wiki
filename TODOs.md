@@ -7,6 +7,7 @@ _...not much time to work on this one, but it's not dead..._
   * No more root thread to coordinate children.
   * Better multi-threaded scalability.
 * Easier settings builder.
+* ReplayLogs strategy.
 ## 0.9 - TBD
 Potential milestones:
 * All xml-doc'ed.
@@ -15,7 +16,6 @@ Potential milestones:
 * Unit-Tests.
 * HistogramAggregator precision overhaul.
 * Examples.
-* ReplayLogs execution configuration preset.
 ## 1.0
 * Enforcing some versioning rules [Major.Minor.Build].
 * JsonStreamAggregator finalized.
