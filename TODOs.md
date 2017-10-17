@@ -1,11 +1,13 @@
 _...not much time to work on this one, but it's not dead..._
 
 ## v0.8 - Architecture overhaul
+
 * Give as much as possible fundamental control to strategy interfaces like IThreadingStrategy, ISpeedStrateg, etc... **[DONE]**
   *  Unlocks more customization without requiring changes to core.
 * Decouple threads. **[DONE]**
   * No more root thread to coordinate children.
   * Better multi-threaded scalability.
+* Write code with having unit tests(in the future) in mind **[DONE]** 
 * Easier settings builder. [IN PROGRESS]
 * ReplayLogs strategy.  [IN PROGRESS]
 ## 0.9 - TBD
