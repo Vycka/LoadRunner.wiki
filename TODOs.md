@@ -1,6 +1,6 @@
 _...not much time to work on this one, but it's not dead..._
 
-## v0.8 - Architecture overhaul
+## v0.8 - Architecture overhaul ~Q1 2018
 
 * Give as much as possible fundamental control to strategy interfaces like IThreadingStrategy, ISpeedStrateg, etc... **[DONE]**
   *  Unlocks more customization without requiring changes to core.
