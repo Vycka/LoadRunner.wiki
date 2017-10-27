@@ -22,6 +22,10 @@ Potential milestones:
 * Enforcing some versioning rules [Major.Minor.Build].
 * JsonStreamAggregator finalized.
   * Beta already accessible in Tools nuget.
+* UI.
+  * Minimalistic and ~~ugly~~ business value first Ui exists in Tools nuget.
+
+## X.X
 * Horizontal scalability.
   * RND...
   * NetworkTimer : ITimer
@@ -29,5 +33,3 @@ Potential milestones:
     * ThreadPool client
   * NetworkAggregator : IAggregator
   * HighLoadStrategy : IStrategy
-* UI.
-  * Minimalistic and ~~ugly~~ business value first Ui exists in Tools nuget.
