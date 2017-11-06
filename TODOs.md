@@ -30,6 +30,7 @@ Potential milestones:
   * RND...
   * NetworkTimer : ITimer
   * NetworkThreadPool : IThreadPool
-    * ThreadPool client
+    * ThreadPool client.
+    * Linux agents.
   * NetworkAggregator : IAggregator
   * HighLoadStrategy : IStrategy
