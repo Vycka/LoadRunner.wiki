@@ -29,6 +29,7 @@ Potential milestones:
 * Horizontal scalability.
   * RND...
   * NetworkTimer : ITimer
+  * Move to .NET Core
   * NetworkThreadPool : IThreadPool
     * ThreadPool client.
     * Linux agents.
