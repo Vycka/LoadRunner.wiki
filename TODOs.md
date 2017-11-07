@@ -7,9 +7,10 @@ _...not much time to work on this one, but it's not dead..._
 * Decouple threads. **[DONE]**
   * No more root thread to coordinate children.
   * Better multi-threaded scalability.
-* Write code with having unit tests(in the future) in mind **[DONE]** 
-* Easier settings builder. [IN PROGRESS]
-* ReplayLogs strategy.  [IN PROGRESS]
+* Write code with having unit tests(in the future) in mind. **[DONE]** 
+* Easier settings builder. **[DONE]** 
+* ReplayLogs strategy. **[DONE]** 
+* Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 ## 0.9 - TBD
 Potential milestones:
 * All xml-doc'ed.
