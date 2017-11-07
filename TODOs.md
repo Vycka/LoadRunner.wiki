@@ -26,12 +26,11 @@ Potential milestones:
   * Minimalistic and ~~ugly~~ business value first Ui exists in Tools nuget.
 
 ## X.X
+* Move to .NET Core
 * Horizontal scalability.
   * RND...
   * NetworkTimer : ITimer
-  * Move to .NET Core
   * NetworkThreadPool : IThreadPool
     * ThreadPool client.
-    * Linux agents.
   * NetworkAggregator : IAggregator
   * HighLoadStrategy : IStrategy
