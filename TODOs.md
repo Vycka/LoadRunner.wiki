@@ -27,6 +27,7 @@ Potential milestones:
   * Minimalistic and ~~ugly~~ business value first Ui exists in Tools nuget.
 
 ## X.X
+* GenericStrategy RnD
 * Execute step error count in ITestState for limits
 * Move to .NET Core
 * Horizontal scalability.
