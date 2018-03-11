@@ -11,6 +11,10 @@ _...not much time to work on this one, but it's not dead..._
 * Easier settings builder. **[DONE]** 
 * ReplayLogs strategy. **[DONE]** 
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
+
+## 0.8.X
+* Move to .NET Core
+* Replace LoadRunnerUi WinForms with Eto.Forms
 ## 0.9 - TBD
 Potential milestones:
 * All xml-doc'ed.
@@ -29,7 +33,6 @@ Potential milestones:
 ## X.X
 * GenericStrategy RnD
 * Execute step error count in ITestState for limits
-* Move to .NET Core
 * Horizontal scalability.
   * RND...
   * NetworkTimer : ITimer
