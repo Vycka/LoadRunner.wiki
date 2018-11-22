@@ -1,7 +1,6 @@
 _...not much time to work on this one, but it's not dead..._
 
-## v0.8 - Architecture overhaul ~2018 Q1
-
+## v0.8 - Architecture overhaul - This is taking longer than expected, but it has to complete soon.
 * Give as much as possible fundamental control to strategy interfaces like IThreadingStrategy, ISpeedStrateg, etc... **[DONE]**
   *  Unlocks more customization without requiring changes to core.
 * Decouple threads. **[DONE]**
@@ -10,10 +9,13 @@ _...not much time to work on this one, but it's not dead..._
 * Write code with having unit tests(in the future) in mind. **[DONE]** 
 * Easier settings builder. **[DONE]** 
 * ReplayLogs strategy. **[DONE]** 
+* Execute step error count in ITestState for limits **[DOLNE]**
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
+* Solve Scheduler issues before locking in v0.8 [IN PROGRESS]
 
 ## 0.8.X
 * Move to .NET Core
+* Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in core.
 * Replace LoadRunnerUi WinForms with Eto.Forms
 ## 0.9 - TBD
 Potential milestones:
@@ -32,7 +34,6 @@ Potential milestones:
 
 ## X.X
 * GenericStrategy RnD
-* Execute step error count in ITestState for limits
 * Horizontal scalability.
   * RND...
   * NetworkTimer : ITimer
