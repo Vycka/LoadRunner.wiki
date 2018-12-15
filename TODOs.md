@@ -10,19 +10,19 @@ _...not much time to work on this one, but it's not dead..._
 * Easier settings builder. **[DONE]** 
 * ReplayLogs strategy. **[DONE]** 
 * Execute step error count in ITestState for limits **[DOLNE]**
-* Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
+* Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in core. **[DONE]**
 * Solve Scheduler issues before locking in v0.8 **[DONE]**
+* Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 
 ## 0.8.X
 * Move to .NET Core
-* Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in core.
 * Replace LoadRunnerUi WinForms with Eto.Forms
+* Unit-Tests.
 ## 0.9 - TBD
 Potential milestones:
 * All xml-doc'ed.
 * Wiki documentation.
 * Cool data-flow architectural diagram.
-* Unit-Tests.
 * HistogramAggregator precision overhaul.
 * Examples.
 ## 1.0
