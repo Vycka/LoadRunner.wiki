@@ -11,7 +11,7 @@ _...not much time to work on this one, but it's not dead..._
 * ReplayLogs strategy. **[DONE]** 
 * Execute step error count in ITestState for limits **[DOLNE]**
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
-* Solve Scheduler issues before locking in v0.8 [IN PROGRESS]
+* Solve Scheduler issues before locking in v0.8 **[DONE]**
 
 ## 0.8.X
 * Move to .NET Core
