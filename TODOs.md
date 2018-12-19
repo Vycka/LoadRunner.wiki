@@ -10,7 +10,7 @@ _...not much time to work on this one, but it's not dead..._
 * Easier settings builder. **[DONE]** 
 * ReplayLogs strategy. **[DONE]** 
 * Execute step error count in ITestState for limits **[DOLNE]**
-* Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in core. **[DONE]**
+* Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in the core. **[DONE]**
 * Solve Scheduler issues before locking in v0.8 **[DONE]**
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 
