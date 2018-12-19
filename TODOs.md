@@ -15,15 +15,16 @@ _...not much time to work on this one, but it's not dead..._
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 
 ## 0.8.X
-* Move to .NET Core
 * Replace LoadRunnerUi WinForms with Eto.Forms
+* Move to .NET Core
 * Unit-Tests.
+* HistogramAggregator precision overhaul.
 ## 0.9 - TBD
 Potential milestones:
 * All xml-doc'ed.
 * Wiki documentation.
 * Cool data-flow architectural diagram.
-* HistogramAggregator precision overhaul.
+
 * Examples.
 ## 1.0
 * Enforcing some versioning rules [Major.Minor.Build].
