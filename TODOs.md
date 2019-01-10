@@ -24,8 +24,6 @@ Potential milestones:
 * All xml-doc'ed.
 * Wiki documentation.
 * Cool data-flow architectural diagram.
-
-* Examples.
 ## 1.0
 * Enforcing some versioning rules [Major.Minor.Build].
 * JsonStreamAggregator finalized.
