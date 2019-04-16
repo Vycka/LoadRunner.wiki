@@ -12,13 +12,12 @@ _...not much time to work on this one, but it's not dead..._
 * Execute step error count in ITestState for limits **[DOLNE]**
 * Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in the core. **[DONE]**
 * Solve Scheduler issues before locking in v0.8 **[DONE]**
+* .NET Standard migration
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 
 ## 0.8.X
 * Create a template-project to have example structure for keeping test scenarios in manageable way with ability to invoke desired scenarios from CLI.
 * Replace LoadRunnerUi WinForms with Eto.Forms
-* Move to .NET Core
-  * Or at least build with .NET Standard
 * Unit-Tests.
 * HistogramAggregator precision overhaul.
 ## 0.9 - TBD
