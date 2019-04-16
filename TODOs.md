@@ -12,7 +12,7 @@ _...not much time to work on this one, but it's not dead..._
 * Execute step error count in ITestState for limits **[DOLNE]**
 * Replace async aggregator with Queue-Switching based pipeline to remove main bottleneck in the core. **[DONE]**
 * Solve Scheduler issues before locking in v0.8 **[DONE]**
-* .NET Standard migration
+* .NET Standard migration. **[DONE]** 
 * Examples on how to use LoadRunner with new architecture. [IN PROGRESS]
 
 ## 0.8.X
